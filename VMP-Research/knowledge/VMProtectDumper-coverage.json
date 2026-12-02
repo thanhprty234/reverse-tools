@@ -1,0 +1,23 @@
+{
+  "repo": "D:/VMP-Research/repos/VMProtectDumper",
+  "commit": "4ace1926c0cab30b85e106f8f9037f82f2abe55f",
+  "files": [
+    {"path":"dll_launcher.c","status":"fully_read","reason":"Full text requested at lines 1-500; EOF 234. Static inspection only."},
+    {"path":"dropper.c","status":"fully_read","reason":"Full text requested at lines 1-1000; EOF 579. Static inspection only."},
+    {"path":"hooks.c","status":"fully_read","reason":"Contiguous batches 1-650 and 651-1400; EOF 1319. Embedded machine-code bytes read as source, not independently disassembled or executed."},
+    {"path":"iat_rebuild.c","status":"fully_read","reason":"Full text requested at lines 1-1000; EOF 976. Static inspection only."},
+    {"path":"LICENSE","status":"fully_read","reason":"Full text requested at lines 1-200; EOF 157. Not legal advice."},
+    {"path":"monitor.c","status":"fully_read","reason":"Full text requested at lines 1-1000; EOF 759. No process or service actions performed."},
+    {"path":"pe_parser.c","status":"fully_read","reason":"Full text requested at lines 1-1000; EOF 627. No PE samples executed."},
+    {"path":"README.md","status":"fully_read","reason":"Full text requested at lines 1-850; EOF 605. Documentation claims distinguished from implementation evidence."},
+    {"path":"reports.c","status":"fully_read","reason":"Full text requested at lines 1-500; EOF 170. Static inspection only."},
+    {"path":"smtdecoder.c","status":"fully_read","reason":"Full text requested at lines 1-1200; EOF 1161. No decoder runtime tests."},
+    {"path":"smtengine.c","status":"fully_read","reason":"Contiguous batches 1-850, 851-1675 and 1676-2500; EOF 2475. No symbolic execution performed."},
+    {"path":"smtengine.h","status":"fully_read","reason":"Full text requested at lines 1-500; EOF 295. Static inspection only."},
+    {"path":"smtsolver.c","status":"fully_read","reason":"Contiguous batches 1-650 and 651-1450; EOF 1365. No SAT/SMT solver execution or external solver validation."},
+    {"path":"smtsolver.h","status":"fully_read","reason":"Full text requested at lines 1-200; EOF 63. Static inspection only."},
+    {"path":"vmpd.h","status":"fully_read","reason":"Full text requested at lines 1-1000; EOF 318. Static inspection only."},
+    {"path":"VMProtectDumper.c","status":"fully_read","reason":"Full text requested at lines 1-1200; EOF 987. Orchestration inspected without running repository code."},
+    {"path":"zip_archive.c","status":"fully_read","reason":"Full text requested at lines 1-500; EOF 264. No archive roundtrip or cryptographic validation."}
+  ]
+}

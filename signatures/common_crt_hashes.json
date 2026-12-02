@@ -1,0 +1,100 @@
+{
+  "description": "NghienHack AI V3.0 Signature Store - Standard CRT and Cryptographic Constants",
+  "crt_names": [
+    "memcpy", "memmove", "memset", "memcmp", "memchr",
+    "strlen", "strnlen", "strcpy", "strncpy", "strcat", "strncat", "strcmp", "strncmp",
+    "sprintf", "snprintf", "vsprintf", "vsnprintf", "printf", "sscanf",
+    "malloc", "free", "realloc", "calloc", "_nh_malloc",
+    "exit", "abort", "_exit", "atexit", "_initterm", "_initterm_e",
+    "__security_check_cookie", "__security_init_cookie",
+    "__scrt_common_main_seh", "__scrt_initialize_crt",
+    "_SEH_prolog4", "_SEH_epilog4", "__local_unwind4",
+    "_CxxThrowException", "__CxxFrameHandler3", "__CxxFrameHandler4",
+    "std::string::basic_string", "std::vector::push_back", "std::allocator",
+    "__GSHandlerCheck", "__GSHandlerCheck_SEH", "__chkstk", "__alloca_probe",
+    "__vcrt_initialize", "__acrt_initialize", "operator new", "operator delete",
+    "runtime.mallocgc", "runtime.gopanic", "core::panicking::panic"
+  ],
+  "crypto_constants": [
+    {
+      "name": "MD5",
+      "constants": ["0x67452301", "0xefcdab89", "0x98badcfe", "0x10325476"],
+      "byte_patterns": ["0123456789abcdef", "67452301efcdab89"],
+      "type": "hash"
+    },
+    {
+      "name": "SHA1",
+      "constants": ["0x67452301", "0xefcdab89", "0x98badcfe", "0x10325476", "0xc3d2e1f0"],
+      "byte_patterns": ["0123456789abcdeffedcba9876543210f0e1d2c3"],
+      "type": "hash"
+    },
+    {
+      "name": "SHA256",
+      "constants": ["0x6a09e667", "0xbb67ae85", "0x3c6ef372", "0xa54ff53a", "0x510e527f", "0x9b05688c", "0x1f83d9ab", "0x5be0cd19"],
+      "byte_patterns": ["67e6096a85ae67bb", "6a09e667bb67ae85", "982f8a4291443771"],
+      "type": "hash"
+    },
+    {
+      "name": "SHA512",
+      "constants": ["0x6a09e667f3bcc908", "0xbb67ae8584caa73b"],
+      "byte_patterns": ["08c9bcf367e6096a", "6a09e667f3bcc908"],
+      "type": "hash"
+    },
+    {
+      "name": "CRC32",
+      "constants": ["0xedb88320", "0x04c11db7"],
+      "byte_patterns": ["2083b8ed", "b71dc104"],
+      "type": "checksum"
+    },
+    {
+      "name": "TEA / XTEA",
+      "constants": ["0x9e3779b9"],
+      "byte_patterns": ["b979379e", "9e3779b9"],
+      "type": "cipher"
+    },
+    {
+      "name": "XXTEA",
+      "constants": ["0x9e3779b9"],
+      "byte_patterns": ["b979379e"],
+      "type": "cipher"
+    },
+    {
+      "name": "AES",
+      "constants": ["0x637c777b", "0x52096ad5", "0xa56363c6"],
+      "byte_patterns": ["637c777bf26b6fc53001672bfed7ab76", "52096ad53036a538bf40a39e81f3d7fb"],
+      "type": "cipher"
+    },
+    {
+      "name": "ChaCha20 / Salsa20",
+      "constants": ["0x61707865", "0x3320646e", "0x79622d32", "0x6b206574"],
+      "byte_patterns": ["657870616e642033322d62797465206b", "657870616e642031362d62797465206b"],
+      "type": "cipher"
+    },
+    {
+      "name": "SM4",
+      "constants": ["0xd690e9fe"],
+      "byte_patterns": ["d690e9fecce13db716b614c228fb2c05"],
+      "type": "cipher"
+    },
+    {
+      "name": "MurmurHash3",
+      "constants": ["0xcc9e2d51", "0x1b873593", "0x85ebca6b", "0xc2b2ae35"],
+      "byte_patterns": ["512d9ecc", "9335871b"],
+      "type": "hash"
+    },
+    {
+      "name": "FNV-1a",
+      "constants": ["0x811c9dc5", "0x01000193"],
+      "byte_patterns": ["c59d1c81"],
+      "type": "hash"
+    }
+  ],
+  "license_suspicious_keywords": [
+    "license", "serial", "token", "activation", "regkey", "expire",
+    "hardwareid", "hwid", "smbios", "cpuid", "macaddress", "volumeid",
+    "trial", "tamper", "integrity", "entitlement", "validatekey", "verifykey",
+    "publickey", "cryptverify", "getvolumeinformation", "getnetworkparams",
+    "getadaptersinfo", "getadaptersaddresses", "cryptprotectdata",
+    "cryptunprotectdata", "bcryptverify", "winhttpsendrequest", "regqueryvalueex"
+  ]
+}

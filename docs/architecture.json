@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "diagram_type": "architecture",
+  "meta": {
+    "title": "Kiến trúc reverse-tools",
+    "quality_profile": "showcase",
+    "viewBox": [1280, 640],
+    "views": [
+      {
+        "id": "delivery",
+        "label": "Luồng phân phối Cách 1",
+        "focus": ["git_repo", "gh_release", "installer", "skill_layer"],
+        "note": "Mã nguồn nhẹ trên GitHub, bộ binary zip trên GitHub Release, cài đồng bộ qua pack/install.ps1."
+      },
+      {
+        "id": "analysis",
+        "label": "Mặt phẳng phân tích",
+        "focus": ["skill_layer", "py_toolkit", "static_engines", "vmp_z3", "unpack_sandbox", "runtime_bridges", "knowledge_store"],
+        "note": "Skill định tuyến tác vụ qua Python toolkit, engine tĩnh, SLEIGH P-code + Z3 và sandbox cô lập."
+      }
+    ]
+  },
+  "components": [
+    {
+      "id": "git_repo",
+      "type": "messagebus",
+      "brand": "github",
+      "label": "GitHub Repo",
+      "sublabel": "Code, skill, docs (< 2 MB)",
+      "pos": [44, 88],
+      "size": [196, 72]
+    },
+    {
+      "id": "gh_release",
+      "type": "cloud",
+      "brand": "github",
+      "label": "GitHub Release",
+      "sublabel": "Binary pack zip (< 2 GB)",
+      "pos": [372, 88],
+      "size": [196, 72]
+    },
+    {
+      "id": "installer",
+      "type": "backend",
+      "label": "pack/install.ps1",
+      "sublabel": "Venv, wheels, skill sync",
+      "pos": [700, 88],
+      "size": [196, 72]
+    },
+    {
+      "id": "skill_layer",
+      "type": "frontend",
+      "label": "Agent Skill",
+      "sublabel": "SKILL.md + 10 playbooks",
+      "pos": [1028, 88],
+      "size": [196, 72]
+    },
+    {
+      "id": "py_toolkit",
+      "type": "backend",
+      "brand": "python",
+      "label": "Python Toolkit",
+      "sublabel": "triage, patch, vm_assist",
+      "pos": [372, 284],
+      "size": [196, 72]
+    },
+    {
+      "id": "static_engines",
+      "type": "backend",
+      "label": "Static Engines",
+      "sublabel": "Ghidra, Rizin, DIE, JADX",
+      "pos": [700, 284],
+      "size": [196, 72]
+    },
+    {
+      "id": "vmp_z3",
+      "type": "security",
+      "label": "P-Code & Z3",
+      "sublabel": "pypcode, varnode, MBA",
+      "pos": [1028, 284],
+      "size": [196, 72]
+    },
+    {
+      "id": "unpack_sandbox",
+      "type": "security",
+      "label": "Unpack & Sandbox",
+      "sublabel": "unthemidator, x64dbg, SBIE",
+      "pos": [372, 480],
+      "size": [196, 72]
+    },
+    {
+      "id": "runtime_bridges",
+      "type": "external",
+      "brand": "node-js",
+      "label": "REA MCP & WSL",
+      "sublabel": "Node REA, asar, binwalk",
+      "pos": [700, 480],
+      "size": [196, 72]
+    },
+    {
+      "id": "knowledge_store",
+      "type": "database",
+      "label": "Signatures & VMP DB",
+      "sublabel": "CRT/crypto, inventory.json",
+      "pos": [1028, 480],
+      "size": [196, 72]
+    }
+  ],
+  "connections": [
+    {
+      "id": "git-to-release",
+      "from": "git_repo",
+      "to": "gh_release",
+      "label": "tag release",
+      "variant": "dashed",
+      "labelDy": -14
+    },
+    {
+      "id": "release-to-installer",
+      "from": "gh_release",
+      "to": "installer",
+      "label": "binary zip",
+      "variant": "emphasis",
+      "labelDy": -14
+    },
+    {
+      "id": "installer-to-skill",
+      "from": "installer",
+      "to": "skill_layer",
+      "label": "expand tokens",
+      "variant": "emphasis",
+      "labelDy": -14
+    },
+    {
+      "id": "git-to-py",
+      "from": "git_repo",
+      "to": "py_toolkit",
+      "label": "scripts & reqs",
+      "variant": "emphasis",
+      "fromSide": "bottom",
+      "toSide": "left"
+    },
+    {
+      "id": "installer-to-engines",
+      "from": "installer",
+      "to": "static_engines",
+      "label": "stage tools",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 54,
+      "labelDy": 36
+    },
+    {
+      "id": "skill-to-vmp",
+      "from": "skill_layer",
+      "to": "vmp_z3",
+      "label": "route tasks",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 54,
+      "labelDy": 36
+    },
+    {
+      "id": "py-to-engines",
+      "from": "py_toolkit",
+      "to": "static_engines",
+      "label": "LIEF / PyGhidra",
+      "labelDy": -14
+    },
+    {
+      "id": "engines-to-vmp",
+      "from": "static_engines",
+      "to": "vmp_z3",
+      "label": "trace / bytes",
+      "variant": "emphasis",
+      "labelDy": -14
+    },
+    {
+      "id": "py-to-unpack",
+      "from": "py_toolkit",
+      "to": "unpack_sandbox",
+      "label": "packed PE",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 52,
+      "labelDy": 36
+    },
+    {
+      "id": "engines-to-bridges",
+      "from": "static_engines",
+      "to": "runtime_bridges",
+      "label": "WSL / MCP",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 52,
+      "labelDy": 36
+    },
+    {
+      "id": "vmp-to-kb",
+      "from": "vmp_z3",
+      "to": "knowledge_store",
+      "label": "sigs & VMP refs",
+      "fromSide": "bottom",
+      "toSide": "top",
+      "labelDx": 62,
+      "labelDy": 36
+    }
+  ],
+  "cards": [
+    {
+      "dot": "cyan",
+      "title": "Phân tách Cách 1",
+      "items": [
+        "Git chỉ lưu mã nguồn, skill & tri thức (< 2 MB)",
+        "Binary nặng đóng gói 1 file zip trên GitHub Release"
+      ]
+    },
+    {
+      "dot": "emerald",
+      "title": "Kiểm chứng tự động",
+      "items": [
+        "rt_selftest.py --quick: 41/41 PASS",
+        "test_regressions.py: 41/41 PASS, 0 personal leaks"
+      ]
+    },
+    {
+      "dot": "amber",
+      "title": "Biên an toàn & cô lập",
+      "items": [
+        "patch_verify.py kiểm byte gốc fail-closed trước khi ghi",
+        "Unpacker động chạy qua Sandboxie-Plus / VM cô lập"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,297 @@
+{
+  "repo": "D:/VMP-Research/repos/vmp-unpacker",
+  "commit": "922fc49eea16d3045d4a4acbe59a055c12a51e02",
+  "scope": "Every file except .git; static source reading only",
+  "repository_code_executed": false,
+  "checkout_modified": false,
+  "files": [
+    {
+      "path": "antidbg.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 558,
+      "read_ranges": [
+        [
+          1,
+          558
+        ]
+      ],
+      "bytes": 21668,
+      "sha256": "c9319a1179e7f954d7edc4f034f5106d685a57135470ccb77e35d5ade6e8820b"
+    },
+    {
+      "path": "antidbg.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 52,
+      "read_ranges": [
+        [
+          1,
+          52
+        ]
+      ],
+      "bytes": 1574,
+      "sha256": "3252d4b3d3aae738deb5a31bcdb4382126a9dd9e58cf12b7a85f4e6ff2a81fe7"
+    },
+    {
+      "path": "common.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 63,
+      "read_ranges": [
+        [
+          1,
+          63
+        ]
+      ],
+      "bytes": 1716,
+      "sha256": "f53adc6653e46eddc9319d7d783d2cc6d5a793df0ab06f86d25484ce07813e71"
+    },
+    {
+      "path": "debugger.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 219,
+      "read_ranges": [
+        [
+          1,
+          219
+        ]
+      ],
+      "bytes": 7785,
+      "sha256": "f77e108992a42c429a06d3955f677150fd8854d3ac0a080b7295bf767fd298d7"
+    },
+    {
+      "path": "debugger.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 46,
+      "read_ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "bytes": 1200,
+      "sha256": "fb910737a29dc771d7535c73b6b63c7d0db015983e595bd64c8c1c790738c78a"
+    },
+    {
+      "path": "dumper.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 56,
+      "read_ranges": [
+        [
+          1,
+          56
+        ]
+      ],
+      "bytes": 2214,
+      "sha256": "2e7d3f13a8a358a18f40812382f5ada35e1c53c423450daff8b9d99ed6b4b0c5"
+    },
+    {
+      "path": "dumper.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 15,
+      "read_ranges": [
+        [
+          1,
+          15
+        ]
+      ],
+      "bytes": 371,
+      "sha256": "b0f28915565b8dfe609a0734cf8fccdcb26fed04b25847780bff576f7a61a611"
+    },
+    {
+      "path": "iat.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 477,
+      "read_ranges": [
+        [
+          1,
+          477
+        ]
+      ],
+      "bytes": 16983,
+      "sha256": "aaceb7744de29240c31ae803779062eb1cb0f4a5c50576e611b2284c2799a01b"
+    },
+    {
+      "path": "iat.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 46,
+      "read_ranges": [
+        [
+          1,
+          46
+        ]
+      ],
+      "bytes": 1271,
+      "sha256": "af8e1dc7e71df7cfbda5b4e9eff729f49f37548bd648c1046098b06150cb1368"
+    },
+    {
+      "path": "iat_mutated.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 113,
+      "read_ranges": [
+        [
+          1,
+          113
+        ]
+      ],
+      "bytes": 4163,
+      "sha256": "65c6ad88a96842e542b4b8592091b7d9d1d8700cc19ae8b290feaf11edca6efe"
+    },
+    {
+      "path": "iat_mutated.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 27,
+      "read_ranges": [
+        [
+          1,
+          27
+        ]
+      ],
+      "bytes": 619,
+      "sha256": "43a5826c4459c01a75a2886d2e6971bef62ea841b99faced388e35d55e24d456"
+    },
+    {
+      "path": "main.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 676,
+      "read_ranges": [
+        [
+          1,
+          676
+        ]
+      ],
+      "bytes": 28466,
+      "sha256": "067516395f0f5ea9e5e3572a56ee0d78f38b83acdc4644a28d1783edaf958e33"
+    },
+    {
+      "path": "oep.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 58,
+      "read_ranges": [
+        [
+          1,
+          58
+        ]
+      ],
+      "bytes": 2003,
+      "sha256": "5862aec063bc687cf0e160473b29fd43aa8a66dd07975d938686786a0fe7b4c1"
+    },
+    {
+      "path": "oep.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 28,
+      "read_ranges": [
+        [
+          1,
+          28
+        ]
+      ],
+      "bytes": 584,
+      "sha256": "b48826b20da346bf19d3515c94bb4c25d145db3a122ecf4f9ab0e987740c90c5"
+    },
+    {
+      "path": "pe.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 179,
+      "read_ranges": [
+        [
+          1,
+          179
+        ]
+      ],
+      "bytes": 6455,
+      "sha256": "a171b34409f9bee1db0744f43863b261ef593d6f94b79ad2b0d63eabfd9d9038"
+    },
+    {
+      "path": "pe.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 40,
+      "read_ranges": [
+        [
+          1,
+          40
+        ]
+      ],
+      "bytes": 1032,
+      "sha256": "b0667cb35312fbcf5139de2a56eb1dacf7784d059c5a6eda8abda47b22e285ea"
+    },
+    {
+      "path": "resolver_runner.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 305,
+      "read_ranges": [
+        [
+          1,
+          305
+        ]
+      ],
+      "bytes": 10989,
+      "sha256": "673283e5ed846cb2ad56c084438f864980337e6e909522da5b238a00c12f4333"
+    },
+    {
+      "path": "resolver_runner.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 32,
+      "read_ranges": [
+        [
+          1,
+          32
+        ]
+      ],
+      "bytes": 880,
+      "sha256": "db98db729797928c948b62686a7c0073145906b88cab801b3995d6b182302846"
+    },
+    {
+      "path": "vmp_unhide.cpp",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 204,
+      "read_ranges": [
+        [
+          1,
+          204
+        ]
+      ],
+      "bytes": 7358,
+      "sha256": "17788fa677d7234f5e6c43a6df7e14851cdd431d6038a03ed65a153b005ad52d"
+    },
+    {
+      "path": "vmp_unhide.h",
+      "status": "fully_read",
+      "reason": "Đã đọc toàn bộ nội dung có số dòng trong phiên khảo sát; file lớn chia batch liên tục, không bỏ đoạn.",
+      "lines": 42,
+      "read_ranges": [
+        [
+          1,
+          42
+        ]
+      ],
+      "bytes": 931,
+      "sha256": "0995eaba7e3343a98f75f3c6b530a796f759294d53e28ffaaab2b09ab50971dc"
+    }
+  ],
+  "summary": {
+    "files": 20,
+    "fully_read": 20,
+    "partial": 0,
+    "metadata_only": 0,
+    "lines": 3236
+  },
+  "knowledge_document": "D:/VMP-Research/knowledge/vmp-unpacker-deep.md"
+}

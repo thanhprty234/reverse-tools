@@ -1,0 +1,53 @@
+[
+  {
+    "repo": "Devirtualization-Vmp-Sample",
+    "physical_files": 17,
+    "coverage_entries": 17,
+    "nonfile_entries": [],
+    "commit": "66e179ca29704e2f89357e3d7f6a76146fd5a906",
+    "clean": true
+  },
+  {
+    "repo": "vmp-reverse-skill",
+    "physical_files": 27,
+    "coverage_entries": 27,
+    "nonfile_entries": [],
+    "commit": "212e7ce9be0fded727274faae821159779763105",
+    "clean": true
+  },
+  {
+    "repo": "vmp-unpacker",
+    "physical_files": 20,
+    "coverage_entries": 20,
+    "nonfile_entries": [],
+    "commit": "922fc49eea16d3045d4a4acbe59a055c12a51e02",
+    "clean": true
+  },
+  {
+    "repo": "VMProtectDumper",
+    "physical_files": 17,
+    "coverage_entries": 17,
+    "nonfile_entries": [],
+    "commit": "4ace1926c0cab30b85e106f8f9037f82f2abe55f",
+    "clean": true
+  },
+  {
+    "repo": "VMP_DEVIRT",
+    "physical_files": 93,
+    "coverage_entries": 103,
+    "nonfile_entries": [
+      "CIA-dataset",
+      "CIA-toolchain",
+      "CIA_toolchain",
+      "Dna",
+      "ProMBA",
+      "Triton",
+      "VMAttack",
+      "llvm-msvc",
+      "ollvm-unflattener",
+      "syntia"
+    ],
+    "commit": "fe3acf2a900e3f103de40bf97b4a1bbcb0dcd549",
+    "clean": true
+  }
+]

@@ -1,0 +1,27 @@
+# Heavy portable binary toolchains (distributed via GitHub Release zip, not Git history)
+/ghidra/
+/rizin/
+/x64dbg/
+/die/
+/jadx/
+/de4dot/
+/asar/
+/unpackers/
+/VMP-Research/repos/
+
+# Machine-bound virtualenv, sandbox runtime, and build output
+/venv-re/
+/Sandboxie-Plus/
+/Sandbox/
+/dist/
+
+# Caches, logs, and temp artifacts
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+pyghidra_cache/
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

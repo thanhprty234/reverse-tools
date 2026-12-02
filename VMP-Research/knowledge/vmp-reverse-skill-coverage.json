@@ -1,0 +1,257 @@
+{
+  "repo": "D:/VMP-Research/repos/vmp-reverse-skill",
+  "commit": "212e7ce9be0fded727274faae821159779763105",
+  "files": [
+    {
+      "path": ".gitignore",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 18,
+      "sha256": "d7e92407090a9736d912748fe427986da3aaab4341b302c65a22488997dd9d40"
+    },
+    {
+      "path": "evals/evals.json",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 81,
+      "sha256": "7fa01deecab1bdb3f835ba25ed1c37d3c040f788a1257deeb0991067984402db"
+    },
+    {
+      "path": "evidence/capability-matrix.json",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 186,
+      "sha256": "e1953fa7760e12a93965ec1f2fe34d9ee4432811d2e74e6272123e1cebe38e53"
+    },
+    {
+      "path": "LICENSE",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 21,
+      "sha256": "cdaa8dedb75c1ab850136caf6720f1310e4fcec8ad5754339a8b90f330b280e5"
+    },
+    {
+      "path": "README.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 89,
+      "sha256": "6aaf299cb9213d324de2583c8ac31673c2734720441b37e6e557a77a5e409b7a"
+    },
+    {
+      "path": "references/environment.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 115,
+      "sha256": "14515576dae6264fe21166ee8c2e4d7eea39cea1d16eabe9152289ae911f4adf"
+    },
+    {
+      "path": "references/handler-classes.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 117,
+      "sha256": "87daead7f8df5dc68f8f3d5d723540aa9e3cc8dbe0b138c34a318af28cba2618"
+    },
+    {
+      "path": "references/harness.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 128,
+      "sha256": "27138c451b8499ec7cd90bd36c2e08df9f0ddcae386ca515a70947c4a5a81578"
+    },
+    {
+      "path": "references/ir-foundations.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 293,
+      "sha256": "5da7c221b3f93f12286f9a7052d2a4cd169c6be984bd579d3865fc27ec8e8794"
+    },
+    {
+      "path": "references/llm-z3-pipeline.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 172,
+      "sha256": "86ad033dae5dcd7dcc3174451fe2121e543afe592bb43b80ff0bf03f678db91f"
+    },
+    {
+      "path": "references/papers.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 80,
+      "sha256": "086a1d1efbdac4f530b5b396387a39189acf3ba70279eade598ab7674e7eabfd"
+    },
+    {
+      "path": "references/pipeline-engineering.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 199,
+      "sha256": "fe60457c9aad9d9873e71d083748ccab421a11c0c0693e013101d1f8305b3fad"
+    },
+    {
+      "path": "references/pitfalls.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 85,
+      "sha256": "db8a7a60cf8f721742c8613cde96cd1ae3a433112acbe0af66212077c314fd13"
+    },
+    {
+      "path": "references/related-tools.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 133,
+      "sha256": "9fd98bebe16a924e0b2aa7ec6a4d32d604bfda0ef00060e7b0bc2f045feb3a16"
+    },
+    {
+      "path": "references/trace-driven-handlers.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 144,
+      "sha256": "4699cd81ca89d9a68070b2aea151f2a82a15dae9b64115ed1704020cbfb77efa"
+    },
+    {
+      "path": "scripts/compact.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 531,
+      "sha256": "438135aacbccf6b5424d1dfb34889eafea9b91e2012ab0beea0cee158d01e806"
+    },
+    {
+      "path": "scripts/doctor.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 122,
+      "sha256": "8db0f15a1ecdb9454a312ee239736532454b5235c878c1645f73aab12e77ded6"
+    },
+    {
+      "path": "scripts/ida_microcode.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 110,
+      "sha256": "537a76d8d51f67281d9d1f0532efb3e10fc85e6ee5221a8e0965129da4ddcbe6"
+    },
+    {
+      "path": "scripts/mkvenv.sh",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 28,
+      "sha256": "5fa8827b1dfc8f5f3ae24be41f3d0ae0141f746c122e49519e23972973b97887"
+    },
+    {
+      "path": "scripts/pcode_lift.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 564,
+      "sha256": "47cfe8c8e4900099fbfac3087d6fdd1b46f56b73bfbdb6120ebc86de9ad4a6e3"
+    },
+    {
+      "path": "scripts/selftest.sh",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 253,
+      "sha256": "d4856efaaa68c6bffc8a7c59e066ddc09ac43519309cce94bc0010ba4cc65840"
+    },
+    {
+      "path": "scripts/trace_slice.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 264,
+      "sha256": "a4c95061df27fd3d6613fc6519550bc305e26d422db448163d551619b30f63ee"
+    },
+    {
+      "path": "scripts/trace_x86.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 287,
+      "sha256": "a2d9c4d67f7e8da632bda9eb0e167c7677798f1d07b8abd04879dbdd40aaf153"
+    },
+    {
+      "path": "scripts/varnode_anchor.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 280,
+      "sha256": "d7519d71e665f108950f57a970ab057188f86e59adec2af9738a5e182e576a30"
+    },
+    {
+      "path": "scripts/vmp_classify.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 887,
+      "sha256": "0d51aa60e141f115e4d2148da7dc0ee113ecc9ab842571c26af84ba3145f78f5"
+    },
+    {
+      "path": "scripts/z3_verify.py",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 627,
+      "sha256": "5dc4f78d4fb63c9ded087cc8631c36e08e98ea0667648343157986508b252f62"
+    },
+    {
+      "path": "SKILL.md",
+      "status": "fully_read",
+      "reason": "Read complete UTF-8 text in full batch output or contiguous read_file pages; static inspection only.",
+      "lines": 280,
+      "sha256": "ed28b2d6d255ed1f70dbcffd4332edbd81818aad54e21d4d17f9aa17655a042e"
+    }
+  ],
+  "summary": {
+    "files": 27,
+    "fully_read": 27,
+    "partial": 0,
+    "metadata_only": 0,
+    "excluded": [
+      ".git"
+    ],
+    "reading_gaps": [],
+    "execution": "Repository scripts/tests were not executed or imported; dependencies not installed.",
+    "static_selftest_check_sites": 41,
+    "optional_ida_check_sites": 1,
+    "static_selftest_check_lines": [
+      124,
+      125,
+      127,
+      128,
+      129,
+      134,
+      135,
+      136,
+      137,
+      138,
+      139,
+      140,
+      145,
+      146,
+      147,
+      148,
+      149,
+      150,
+      156,
+      157,
+      158,
+      164,
+      165,
+      166,
+      167,
+      170,
+      177,
+      180,
+      181,
+      184,
+      193,
+      218,
+      219,
+      223,
+      224,
+      225,
+      233,
+      246,
+      247,
+      248,
+      249
+    ]
+  },
+  "verification_gaps": [
+    "No runtime verification as explicitly requested",
+    "External harness path, datasets, raw historical logs and linked articles not supplied in this checkout",
+    "Third-party APIs and dependencies not installed or experimentally validated"
+  ],
+  "checkout_status": ""
+}

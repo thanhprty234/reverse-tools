@@ -1,0 +1,625 @@
+{
+  "repo": "D:/VMP-Research/repos/VMP_DEVIRT",
+  "commit": "fe3acf2a900e3f103de40bf97b4a1bbcb0dcd549",
+  "scope": "Static source/text study; .git excluded; no submodule initialization, checkout modification, code execution or build. fully_read means textual inspection, not runtime verification.",
+  "files": [
+    {
+      "path": ".dockerignore",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 174
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4724
+    },
+    {
+      "path": ".github/workflows/cmake-multi-platform.yml",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1686
+    },
+    {
+      "path": ".github/workflows/main.yml",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1643
+    },
+    {
+      "path": ".gitignore",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 828
+    },
+    {
+      "path": ".gitlab-ci.yml",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 3799
+    },
+    {
+      "path": ".gitleaks.toml",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 362
+    },
+    {
+      "path": ".gitmodules",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1006
+    },
+    {
+      "path": "CIA-dataset",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit da852f7f405d47dadb8f6d625fc8f5fbe7d7035f",
+      "commit": "da852f7f405d47dadb8f6d625fc8f5fbe7d7035f"
+    },
+    {
+      "path": "CIA-toolchain",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit c249116a776ec19c03a3643c889edf0cd65bab69",
+      "commit": "c249116a776ec19c03a3643c889edf0cd65bab69"
+    },
+    {
+      "path": "CIA.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 74710
+    },
+    {
+      "path": "CIA_toolchain",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit c249116a776ec19c03a3643c889edf0cd65bab69",
+      "commit": "c249116a776ec19c03a3643c889edf0cd65bab69"
+    },
+    {
+      "path": "CMakeLists.txt",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 348
+    },
+    {
+      "path": "Dna",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit edee55d19834c8a6cba0158da5a5ddfe9dd844fc",
+      "commit": "edee55d19834c8a6cba0158da5a5ddfe9dd844fc"
+    },
+    {
+      "path": "LEGAL.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1819
+    },
+    {
+      "path": "LICENSE",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1480
+    },
+    {
+      "path": "ProMBA",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit 36f464caac95663e1164d67daf608eae49ebde7b",
+      "commit": "36f464caac95663e1164d67daf608eae49ebde7b"
+    },
+    {
+      "path": "README.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 11115
+    },
+    {
+      "path": "Triton",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit e312eafcdf507d9aebd0f8a7daf2eb4c28a19d30",
+      "commit": "e312eafcdf507d9aebd0f8a7daf2eb4c28a19d30"
+    },
+    {
+      "path": "VMAttack",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit 67dcce6087163d85bbe7780e3f6e6e9e72e2212a",
+      "commit": "67dcce6087163d85bbe7780e3f6e6e9e72e2212a"
+    },
+    {
+      "path": "VMHUNT/Makefile",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 541
+    },
+    {
+      "path": "VMHUNT/README.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1030
+    },
+    {
+      "path": "VMHUNT/core.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 9543
+    },
+    {
+      "path": "VMHUNT/core.hpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2922
+    },
+    {
+      "path": "VMHUNT/instrace_vm.txt",
+      "status": "partial",
+      "reason": "Only first 500 text characters inspected for format/provenance; multi-megabyte trace not fully read or semantically validated.",
+      "bytes": 21214173
+    },
+    {
+      "path": "VMHUNT/main.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 895
+    },
+    {
+      "path": "VMHUNT/mg-symengine.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 59322
+    },
+    {
+      "path": "VMHUNT/mg-symengine.hpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2907
+    },
+    {
+      "path": "VMHUNT/parser.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 8510
+    },
+    {
+      "path": "VMHUNT/parser.hpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 266
+    },
+    {
+      "path": "VMHUNT/slicer.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 15801
+    },
+    {
+      "path": "VMHUNT/source/test.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 131
+    },
+    {
+      "path": "VMHUNT/test",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 14932
+    },
+    {
+      "path": "VMHUNT/tracer/instracelog.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2280
+    },
+    {
+      "path": "VMHUNT/tracer/makefile",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 697
+    },
+    {
+      "path": "VMHUNT/tracer/makefile.rules",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2929
+    },
+    {
+      "path": "VMHUNT/vmextract.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 25075
+    },
+    {
+      "path": "aether/apr/filter.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2552
+    },
+    {
+      "path": "aether/devirt/stack_elim.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 3698
+    },
+    {
+      "path": "aether/devirt/vpc_tracer.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 5800
+    },
+    {
+      "path": "aether/mba/linear.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 5088
+    },
+    {
+      "path": "aether/mba/synthesizer.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6786
+    },
+    {
+      "path": "aether/pipeline.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2266
+    },
+    {
+      "path": "deobfuscation/README.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 5710
+    },
+    {
+      "path": "deobfuscation/deobfuscator/Makefile",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 177
+    },
+    {
+      "path": "deobfuscation/deobfuscator/tracer/instracelog.cpp",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 15969
+    },
+    {
+      "path": "deobfuscation/deobfuscator/tracer/makefile",
+      "status": "fully_read",
+      "reason": "Full Pin template covered by prior read; Git blob identity also matches fully read VMHUNT tracer template.",
+      "bytes": 697
+    },
+    {
+      "path": "deobfuscation/deobfuscator/tracer/makefile.rules",
+      "status": "fully_read",
+      "reason": "Full Pin template covered by prior read; Git blob identity also matches fully read VMHUNT tracer template.",
+      "bytes": 2929
+    },
+    {
+      "path": "deobfuscation/test/Makefile",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 748
+    },
+    {
+      "path": "deobfuscation/test/compare.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4895
+    },
+    {
+      "path": "deobfuscation/test/extract_trace.sh",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2650
+    },
+    {
+      "path": "deobfuscation/test/find_regions.sh",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 3127
+    },
+    {
+      "path": "deobfuscation/test/test.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1713
+    },
+    {
+      "path": "deobfuscation/triton/qiling_triton.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 8141
+    },
+    {
+      "path": "deobfuscation/triton/test.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 5827
+    },
+    {
+      "path": "docs/aether64_paper.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 472023
+    },
+    {
+      "path": "docs/aether64_paper.tex",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 58994
+    },
+    {
+      "path": "docs/aether64_paper.typ",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 54579
+    },
+    {
+      "path": "docs/aether64_paper_anonymized.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 470278
+    },
+    {
+      "path": "docs/aether64_paper_anonymized.typ",
+      "status": "fully_read",
+      "reason": "Full contents compared by unified diff to fully read identified Typst source; unchanged portions inherited from that full read.",
+      "bytes": 54423
+    },
+    {
+      "path": "docs/cover_letter.md",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6704
+    },
+    {
+      "path": "docs/cover_letter.txt",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6551
+    },
+    {
+      "path": "docs/cover_letter_JCVHT.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 109004
+    },
+    {
+      "path": "docs/cover_letter_JCVHT.typ",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4164
+    },
+    {
+      "path": "docs/ethical_and_legal_declarations.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 94847
+    },
+    {
+      "path": "docs/ethical_and_legal_declarations.typ",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4146
+    },
+    {
+      "path": "docs/fig1_architecture.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 61661
+    },
+    {
+      "path": "docs/fig1_architecture.png",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 268557
+    },
+    {
+      "path": "docs/fig1_architecture.svg",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 8343
+    },
+    {
+      "path": "docs/fig2_benchmark_charts.pdf",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 29563
+    },
+    {
+      "path": "docs/fig2_benchmark_charts.png",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 117139
+    },
+    {
+      "path": "docs/fig2_benchmark_charts.svg",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6655
+    },
+    {
+      "path": "docs/fig3_decompiler_comparison.png",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 542568
+    },
+    {
+      "path": "docs/generate_figures.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 16605
+    },
+    {
+      "path": "llvm-msvc",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit 74392cc291c738f891eff524c967ebe7ce93c9a4",
+      "commit": "74392cc291c738f891eff524c967ebe7ce93c9a4"
+    },
+    {
+      "path": "llvm_scripts/optimize.sh",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 339
+    },
+    {
+      "path": "ollvm-unflattener",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit db0404ff313630d5669fb3f898a1e52f5d927a8d",
+      "commit": "db0404ff313630d5669fb3f898a1e52f5d927a8d"
+    },
+    {
+      "path": "research/sigma/mba.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4094
+    },
+    {
+      "path": "syntia",
+      "status": "metadata_only",
+      "reason": "Uninitialized submodule gitlink; external content unavailable and not fetched. Commit 36028935cac1a62a8909c1e46a1d818b7c2a43b4",
+      "commit": "36028935cac1a62a8909c1e46a1d818b7c2a43b4"
+    },
+    {
+      "path": "tests/benchmark_results.json",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 753
+    },
+    {
+      "path": "tests/diffing_dataset_benchmark.json",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 4370
+    },
+    {
+      "path": "tests/evaluate_deobfuscation.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 8257
+    },
+    {
+      "path": "tests/real_benchmark_results.json",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2291
+    },
+    {
+      "path": "tests/test_cff.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 2881
+    },
+    {
+      "path": "tests/test_diffing_dataset.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6647
+    },
+    {
+      "path": "tests/test_mba.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 1651
+    },
+    {
+      "path": "tests/test_real_deobfuscator.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 6142
+    },
+    {
+      "path": "triton_script/attack_vmp.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 16070
+    },
+    {
+      "path": "triton_script/looking_jmp.py",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 5076
+    },
+    {
+      "path": "triton_script/run_devirt.sh",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 443
+    },
+    {
+      "path": "triton_script/vmp_binaries/binaries/sample3.bin",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 15528
+    },
+    {
+      "path": "triton_script/vmp_binaries/binaries/sample3.vmp.bin",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 3048987
+    },
+    {
+      "path": "triton_script/vmp_binaries/binaries/sample5.bin",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 15528
+    },
+    {
+      "path": "triton_script/vmp_binaries/binaries/sample5.vmp.bin",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 3048107
+    },
+    {
+      "path": "triton_script/vmp_binaries/build.sh",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 235
+    },
+    {
+      "path": "triton_script/vmp_binaries/samples-source/icmp.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 504
+    },
+    {
+      "path": "triton_script/vmp_binaries/samples-source/sample3.c",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 935
+    },
+    {
+      "path": "triton_script/vmp_binaries/vmp_sdk/VMProtectSDK.h",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 3476
+    },
+    {
+      "path": "triton_script/vmp_binaries/vmp_sdk/libVMProtectSDK32.so",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 26381
+    },
+    {
+      "path": "triton_script/vmp_binaries/vmp_sdk/libVMProtectSDK64.so",
+      "status": "metadata_only",
+      "reason": "Binary/PDF/media excluded from content study; path and byte size inventoried, not executed or decoded.",
+      "bytes": 32076
+    },
+    {
+      "path": "triton_script/vmp_traces/icmp.vmp.trace.1",
+      "status": "fully_read",
+      "reason": "Read full source/text with line-numbered inspection; static only, no repository code executed.",
+      "bytes": 44
+    },
+    {
+      "path": "triton_script/vmp_traces/icmp.vmp.trace.2",
+      "status": "partial",
+      "reason": "Only first 500 text characters inspected for format/provenance; multi-megabyte trace not fully read or semantically validated.",
+      "bytes": 2627099
+    },
+    {
+      "path": "triton_script/vmp_traces/sample3.vmp.trace",
+      "status": "partial",
+      "reason": "Only first 500 text characters inspected for format/provenance; multi-megabyte trace not fully read or semantically validated.",
+      "bytes": 4109723
+    }
+  ]
+}

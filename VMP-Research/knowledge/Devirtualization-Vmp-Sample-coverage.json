@@ -1,0 +1,23 @@
+{
+  "repo": "D:/VMP-Research/repos/Devirtualization-Vmp-Sample",
+  "commit": "66e179ca29704e2f89357e3d7f6a76146fd5a906",
+  "files": [
+    {"path":"README.md","status":"fully_read","reason":"Đọc toàn bộ 294 dòng văn bản; đối chiếu tuyên bố với source và artifact. Ảnh URL bên ngoài không tải/xem, không dùng làm chứng cứ."},
+    {"path":"classify.py","status":"fully_read","reason":"Đọc toàn bộ 26 dòng: section reader, unique order, count và disassembly tuyến tính; không thực thi."},
+    {"path":"classify2.py","status":"fully_read","reason":"Đọc toàn bộ 22 dòng: reader, giới hạn 200 instruction và lọc substring toán hạng, tối đa 9 dòng; không thực thi."},
+    {"path":"devirt_inject.py","status":"fully_read","reason":"Đọc toàn bộ 111 dòng: emitter hardcode, string layout, relative fixup, PE writer và assumptions; không chạy hoặc tạo binary."},
+    {"path":"devirt_verify.py","status":"fully_read","reason":"Đọc toàn bộ 54 dòng: loader, import stubs, fake state, termination và thiếu oracle/assertion; không thực thi."},
+    {"path":"disasm.py","status":"fully_read","reason":"Đọc toàn bộ 33 dòng: argument format, section bound và viewer Capstone; không thực thi."},
+    {"path":"handler_ctx.txt","status":"fully_read","reason":"Đọc toàn bộ 113 record sáu cột hex; parser độc lập đối chiếu toàn bộ handlers/steps và thống kê phase register."},
+    {"path":"handlers.txt","status":"fully_read","reason":"Đọc toàn bộ 113 target; đếm 88 unique và đối chiếu context, bước và header ASM."},
+    {"path":"handlers_asm.txt","status":"fully_read","reason":"Giải mã UTF-16LE, đọc đủ 878 dòng; kiểm tra 88 nhóm và tần suất. Artifact chỉ chứa trích lọc tối đa 9 instruction mỗi handler, không phải full disassembly."},
+    {"path":"lift.py","status":"fully_read","reason":"Đọc toàn bộ 75 dòng: parser, OPS, infer không được gọi, FAM cố định, formatter; không thực thi."},
+    {"path":"lift.txt","status":"fully_read","reason":"Giải mã UTF-16LE, đọc toàn bộ 114 dòng; parser nghiên cứu độc lập kiểm tra 113 hàng với steps/context, không sai khác trường hiển thị."},
+    {"path":"out.txt","status":"fully_read","reason":"Giải mã UTF-16LE, đọc toàn bộ 184 dòng stdout lịch sử; đối chiếu số liệu, callout và đường dẫn tác giả; không coi là runtime mới."},
+    {"path":"rets.txt","status":"fully_read","reason":"Đọc toàn bộ 167 cặp hex; kiểm tra tất cả đều có trong tập cạnh RIP liên tiếp của trace, không chứng minh semantics RET."},
+    {"path":"steps.txt","status":"partial","reason":"Parser độc lập đọc và validate toàn bộ 4236 dòng, 113 header và 4123 memory records; thống kê width/value/phase. Đọc sâu các đoạn đầu/cuối, STEP 50-52,84-85,111-112 và tương quan mẫu; không nghiên cứu ngữ nghĩa riêng từng event. READ callback value không phải dữ liệu memory thật."},
+    {"path":"trace.txt","status":"partial","reason":"Parser độc lập đọc toàn bộ 29002 địa chỉ, đếm VM range, hook sites, RET adjacency và sáu callout. Đọc mẫu đầu/cuối và dispatch/callout tiêu biểu; không decode/hiểu từng instruction vì thiếu PE bytes."},
+    {"path":"vip.txt","status":"fully_read","reason":"Đọc cả hai record và đối chiếu hook dispatcher, steps và phase; dword này được mem_read tường minh khác callback READ value."},
+    {"path":"vmtrace.py","status":"fully_read","reason":"Đọc toàn bộ 205 dòng: loader, entry/state, import model, hooks, serializer, stop/error semantics và assumptions; không thực thi."}
+  ]
+}
